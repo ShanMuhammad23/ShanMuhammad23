@@ -40,49 +40,49 @@ shan@github ~ $ ./whoami.sh
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://hostellizer.com/"><img width="100%" src="./assets/shots/hostellizer.svg" alt="Hostellizer — hostel management SaaS" /></a>
+      <a href="https://www.pilotshala.com/"><img width="100%" src="./assets/shots/pilotshala.svg" alt="PilotShala — DGCA exam prep platform" /></a>
       <br /><br />
-      <b><a href="https://github.com/ShanMuhammad23/hostellizer_admin_dashboard">Hostellizer</a></b> — Hostel management SaaS: role-based auth, payments, real-time chat and an admin dashboard.
-      <br /><a href="https://hostellizer.com/">Live</a> · <a href="https://github.com/ShanMuhammad23/hostellizer_admin_dashboard">Code</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://www.pilotshala.com/"><img width="100%" src="./assets/shots/pilotshala.svg" alt="PilotShala — CPL exam prep platform" /></a>
-      <br /><br />
-      <b><a href="https://github.com/ShanMuhammad23/pilotshala">PilotShala</a></b> — CPL / exam prep platform with student dashboards and admin tools.
+      <b><a href="https://github.com/ShanMuhammad23/pilotshala">PilotShala</a></b> — DGCA / CPL exam prep platform with self-study, live ground classes, student dashboards and admin tools.
       <br /><a href="https://www.pilotshala.com/">Live</a> · <a href="https://github.com/ShanMuhammad23/pilotshala">Code</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/ShanMuhammad23/alumni-portal"><img width="100%" src="./assets/shots/alumni-portal.svg" alt="Alumni Portal — University of Lahore alumni network" /></a>
+      <a href="https://zikrova.vercel.app"><img width="100%" src="./assets/shots/zikrova.svg" alt="Zikrova — bulk price editor for Shopify" /></a>
       <br /><br />
-      <b><a href="https://github.com/ShanMuhammad23/alumni-portal">Alumni Portal</a></b> — University alumni network: profiles, connections and community for UOL graduates.
-      <br /><a href="https://github.com/ShanMuhammad23/alumni-portal">Code</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/ShanMuhammad23/dutch-finance-app"><img width="100%" src="./assets/shots/dutch-finance.svg" alt="Dutch Finance App" /></a>
-      <br /><br />
-      <b><a href="https://github.com/ShanMuhammad23/dutch-finance-app">Dutch Finance App</a></b> — Finance management app built with TypeScript.
-      <br /><a href="https://github.com/ShanMuhammad23/dutch-finance-app">Code</a>
+      <b><a href="https://github.com/ShanMuhammad23/zikrova">Zikrova</a></b> — Bulk price editor for Shopify: reprice a whole store in minutes, schedule sales with auto-revert, and undo any operation in one click.
+      <br /><a href="https://zikrova.vercel.app">Live</a> · <a href="https://github.com/ShanMuhammad23/zikrova">Code</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/ShanMuhammad23/uol-alert-system"><img width="100%" src="./assets/shots/uol-alert.svg" alt="UOL Alert System" /></a>
+      <a href="https://commentops.vercel.app"><img width="100%" src="./assets/shots/commentops.svg" alt="CommentOps — social comment operations dashboard" /></a>
       <br /><br />
-      <b><a href="https://github.com/ShanMuhammad23/uol-alert-system">UOL Alert System</a></b> — University alert system for fast, reliable campus notifications.
-      <br /><a href="https://github.com/ShanMuhammad23/uol-alert-system">Code</a>
+      <b><a href="https://github.com/ShanMuhammad23/commentops">CommentOps</a></b> — Operations dashboard for social comment intake, review and human-approved replies.
+      <br /><a href="https://commentops.vercel.app">Live</a> · <a href="https://github.com/ShanMuhammad23/commentops">Code</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/ShanMuhammad23/parentfit"><img width="100%" src="./assets/shots/parentfit.svg" alt="ParentFit" /></a>
+      <a href="https://parentfit.vercel.app"><img width="100%" src="./assets/shots/parentfit.svg" alt="ParentFit — senior fitness and wellness app" /></a>
       <br /><br />
-      <b><a href="https://github.com/ShanMuhammad23/parentfit">ParentFit</a></b> — Fitness app for parents, built with JavaScript and React.
-      <br /><a href="https://github.com/ShanMuhammad23/parentfit">Code</a>
+      <b><a href="https://github.com/ShanMuhammad23/parentfit">ParentFit</a></b> — Senior fitness & wellness app: daily coach, gentle routines, schedules and progress for parents.
+      <br /><a href="https://parentfit.vercel.app">Live</a> · <a href="https://github.com/ShanMuhammad23/parentfit">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://shanijoiya.vercel.app"><img width="100%" src="./assets/shots/portfolio.svg" alt="Portfolio — Shan Muhammad" /></a>
+      <br /><br />
+      <b><a href="https://github.com/ShanMuhammad23/portfolio">Portfolio</a></b> — My personal portfolio: turning digital ambitions into high-performance realities, built with React, Vite & Tailwind CSS.
+      <br /><a href="https://shanijoiya.vercel.app">Live</a> · <a href="https://github.com/ShanMuhammad23/portfolio">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://movies-search.vercel.app"><img width="100%" src="./assets/shots/movies.svg" alt="MoviesSearch — movie search app" /></a>
+      <br /><br />
+      <b><a href="https://github.com/ShanMuhammad23/MoviesSearch">MoviesSearch</a></b> — Movie search app: find any film instantly with a clean, fast interface.
+      <br /><a href="https://movies-search.vercel.app">Live</a> · <a href="https://github.com/ShanMuhammad23/MoviesSearch">Code</a>
     </td>
   </tr>
 </table>
 
-**More builds:** [Portfolio](https://github.com/ShanMuhammad23/portfolio) — personal portfolio with React, Vite & Tailwind ([live](https://shanijoiya.vercel.app)) · [FullStack Todo](https://github.com/ShanMuhammad23/fullstacktodo) — full-stack todo app · [Expense Tracker](https://github.com/ShanMuhammad23/expensetrackerreact) — React expense tracker · [TextTools](https://github.com/ShanMuhammad23/TextTools) — text utilities · [MoviesSearch](https://github.com/ShanMuhammad23/MoviesSearch) — movie search app · [NewsEra](https://github.com/ShanMuhammad23/NewsEra) — news app
+**More builds:** [Hostellizer](https://github.com/ShanMuhammad23/hostellizer_admin_dashboard) — hostel management SaaS with role-based auth, payments & real-time chat · [Alumni Portal](https://github.com/ShanMuhammad23/alumni-portal) — UOL alumni network · [Dutch Finance App](https://github.com/ShanMuhammad23/dutch-finance-app) — finance management ([live](https://dutch-finance-app.vercel.app)) · [UOL Alert System](https://github.com/ShanMuhammad23/uol-alert-system) — university early-alert system · [FullStack Todo](https://github.com/ShanMuhammad23/fullstacktodo) · [Expense Tracker](https://github.com/ShanMuhammad23/expensetrackerreact) · [TextTools](https://github.com/ShanMuhammad23/TextTools) — text utilities ([live](https://texttools.vercel.app))
 
 ## Tech I ship with
 
