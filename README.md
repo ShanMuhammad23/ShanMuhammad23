@@ -115,11 +115,7 @@ shan@github ~ $ ./whoami.sh
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShanMuhammad23/ShanMuhammad23/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShanMuhammad23/ShanMuhammad23/output/snake-dark.svg" />
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/ShanMuhammad23/ShanMuhammad23/output/snake-dark.svg" />
-</picture>
+<img alt="Contribution snake animation" src="./assets/snake-dark.svg" />
 
 </div>
 
