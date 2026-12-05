@@ -40,49 +40,96 @@ shan@github ~ $ ./whoami.sh
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://www.pilotshala.com/"><img width="100%" src="./assets/shots/pilotshala.svg" alt="PilotShala — DGCA exam prep platform" /></a>
+      <a href="https://app.tradesgrow.co.uk/"><img width="100%" src="./assets/shots/pf-tradesgrow.svg" alt="Trades Grow — lead gen campaign platform" /></a>
       <br /><br />
-      <b><a href="https://github.com/ShanMuhammad23/pilotshala">PilotShala</a></b> — DGCA / CPL exam prep platform with self-study, live ground classes, student dashboards and admin tools.
-      <br /><a href="https://www.pilotshala.com/">Live</a> · <a href="https://github.com/ShanMuhammad23/pilotshala">Code</a>
+      <b><a href="https://app.tradesgrow.co.uk/">Trades Grow</a></b> — Lead-gen campaign ops platform for trade clients: real-time Meta/Google campaign monitoring & alerts, lead pipeline, client portal and Stripe billing. 📈 100% of manual campaign checks eliminated.
+      <br /><a href="https://app.tradesgrow.co.uk/">Live</a>
+      <br /><sub>Next.js · Supabase · Stripe · Meta API</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://zikrova.vercel.app"><img width="100%" src="./assets/shots/zikrova.svg" alt="Zikrova — bulk price editor for Shopify" /></a>
+      <a href="https://postideas.co/"><img width="100%" src="./assets/shots/pf-postideas.svg" alt="PostIdeas — AI content generation SaaS" /></a>
       <br /><br />
-      <b><a href="https://github.com/ShanMuhammad23/zikrova">Zikrova</a></b> — Bulk price editor for Shopify: reprice a whole store in minutes, schedule sales with auto-revert, and undo any operation in one click.
-      <br /><a href="https://zikrova.vercel.app">Live</a> · <a href="https://github.com/ShanMuhammad23/zikrova">Code</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://commentops.vercel.app"><img width="100%" src="./assets/shots/commentops.svg" alt="CommentOps — social comment operations dashboard" /></a>
-      <br /><br />
-      <b><a href="https://github.com/ShanMuhammad23/commentops">CommentOps</a></b> — Operations dashboard for social comment intake, review and human-approved replies.
-      <br /><a href="https://commentops.vercel.app">Live</a> · <a href="https://github.com/ShanMuhammad23/commentops">Code</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://parentfit.vercel.app"><img width="100%" src="./assets/shots/parentfit.svg" alt="ParentFit — senior fitness and wellness app" /></a>
-      <br /><br />
-      <b><a href="https://github.com/ShanMuhammad23/parentfit">ParentFit</a></b> — Senior fitness & wellness app: daily coach, gentle routines, schedules and progress for parents.
-      <br /><a href="https://parentfit.vercel.app">Live</a> · <a href="https://github.com/ShanMuhammad23/parentfit">Code</a>
+      <b><a href="https://postideas.co/">PostIdeas</a></b> — AI content SaaS: LLM APIs turn newsletters into publish-ready posts in the user's own voice, with admin panel & Stripe subscriptions. 📈 1,000+ posts sifted daily.
+      <br /><a href="https://postideas.co/">Live</a> · <a href="https://github.com/ShanMuhammad23/postideas">Code</a>
+      <br /><sub>Next.js · LLM APIs · Supabase · Stripe</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://shanijoiya.vercel.app"><img width="100%" src="./assets/shots/portfolio.svg" alt="Portfolio — Shan Muhammad" /></a>
+      <a href="https://github.com/ShanMuhammad23/dutch-finance-app"><img width="100%" src="./assets/shots/pf-accounting.svg" alt="Accounting & Finance Management Platform" /></a>
       <br /><br />
-      <b><a href="https://github.com/ShanMuhammad23/portfolio">Portfolio</a></b> — My personal portfolio: turning digital ambitions into high-performance realities, built with React, Vite & Tailwind CSS.
-      <br /><a href="https://shanijoiya.vercel.app">Live</a> · <a href="https://github.com/ShanMuhammad23/portfolio">Code</a>
+      <b><a href="https://github.com/ShanMuhammad23/dutch-finance-app">Accounting & Finance Platform</a></b> — Multi-tenant bookkeeping: invoicing with PDFs, expense tracking, bank statement imports with a smart matching engine, cash-flow dashboards and a full audit log. 📈 70% bookkeeping effort cut.
+      <br /><a href="https://github.com/ShanMuhammad23/dutch-finance-app">Code</a>
+      <br /><sub>Next.js · PostgreSQL · Prisma · NextAuth</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://movies-search.vercel.app"><img width="100%" src="./assets/shots/movies.svg" alt="MoviesSearch — movie search app" /></a>
+      <a href="https://pilotshala.com/"><img width="100%" src="./assets/shots/pf-pilotshala.svg" alt="Pilot Shala — pilot exam prep platform" /></a>
       <br /><br />
-      <b><a href="https://github.com/ShanMuhammad23/MoviesSearch">MoviesSearch</a></b> — Movie search app: find any film instantly with a clean, fast interface.
-      <br /><a href="https://movies-search.vercel.app">Live</a> · <a href="https://github.com/ShanMuhammad23/MoviesSearch">Code</a>
+      <b><a href="https://pilotshala.com/">Pilot Shala</a></b> — Pilot exam prep platform with student/admin dashboards, performance tracking and Razorpay subscriptions. 📈 +45% student engagement, 50% less admin workload.
+      <br /><a href="https://pilotshala.com/">Live</a> · <a href="https://github.com/ShanMuhammad23/pilotshala">Code</a>
+      <br /><sub>Next.js · Tailwind CSS · MongoDB · Razorpay</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://zuvelio.com/"><img width="100%" src="./assets/shots/pf-zuvelio.svg" alt="Zuvelio Jewels — e-commerce store" /></a>
+      <br /><br />
+      <b><a href="https://zuvelio.com/">Zuvelio Jewels</a></b> — Shopify e-commerce launch for a jewelry brand: responsive storefront and payment gateway. 📈 +30% monthly sales, new customers beyond local markets.
+      <br /><a href="https://zuvelio.com/">Live</a> · <a href="https://github.com/ShanMuhammad23/Zuvelio">Code</a>
+      <br /><sub>Shopify · E-Commerce · Payment Gateway</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://hostel-manager-pro.vercel.app/"><img width="100%" src="./assets/shots/pf-hostel-manager.svg" alt="Hostel Management System" /></a>
+      <br /><br />
+      <b><a href="https://hostel-manager-pro.vercel.app/">Hostel Management System</a></b> — Digital hostel management: student records, payment history and expense tracking in one dashboard. 📈 80% of manual tasks automated, financial errors down 70%.
+      <br /><a href="https://hostel-manager-pro.vercel.app/">Live</a> · <a href="https://github.com/ShanMuhammad23/hostellizer_admin_dashboard">Code</a>
+      <br /><sub>Next.js · Tailwind CSS · Supabase</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://hostellizer.com/"><img width="100%" src="./assets/shots/pf-hostellizer.svg" alt="Hostellizer — hostel finder platform" /></a>
+      <br /><br />
+      <b><a href="https://hostellizer.com/">Hostellizer</a></b> — Hostel finder platform with smart search, filters and booking dashboards for students. 📈 60% faster search, hostel occupancy up ~35%.
+      <br /><a href="https://hostellizer.com/">Live</a> · <a href="https://github.com/ShanMuhammad23/hostellizer-finder-portal">Code</a>
+      <br /><sub>Next.js · Tailwind CSS · Supabase</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.fitnessnetwork.com.au/"><img width="100%" src="./assets/shots/pf-fitness.svg" alt="Fitness Network — gym chain website" /></a>
+      <br /><br />
+      <b><a href="https://www.fitnessnetwork.com.au/">Fitness Network</a></b> — Gym chain website rebuild with modern UI, SEO and speed optimisation. 📈 +20% member sign-ups, bounce rate down 35%.
+      <br /><a href="https://www.fitnessnetwork.com.au/">Live</a>
+      <br /><sub>WordPress · E-Commerce · SEO</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://portfolio.diagnostikweb.com/portfolio-3"><img width="100%" src="./assets/shots/pf-blue-sky.svg" alt="Blue Sky — real estate exam prep" /></a>
+      <br /><br />
+      <b><a href="https://portfolio.diagnostikweb.com/portfolio-3">Blue Sky</a></b> — Real-estate exam prep platform for a Virginia startup: interactive learning features and animations, launched in under 6 weeks. 📈 100+ students onboarded in month one.
+      <br /><a href="https://portfolio.diagnostikweb.com/portfolio-3">Case study</a>
+      <br /><sub>React · Next.js · Tailwind CSS</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://a-secret-message.vercel.app/"><img width="100%" src="./assets/shots/pf-secret-message.svg" alt="Anonymous Feedback System" /></a>
+      <br /><br />
+      <b><a href="https://a-secret-message.vercel.app/">Anonymous Feedback System</a></b> — Real-time anonymous feedback system with authentication and admin dashboards for honest team input. 📈 +50% feedback participation.
+      <br /><a href="https://a-secret-message.vercel.app/">Live</a>
+      <br /><sub>React · Next.js · Tailwind CSS · Auth</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://minifier-code.vercel.app/"><img width="100%" src="./assets/shots/pf-minifier.svg" alt="Minifier-Code — developer tool" /></a>
+      <br /><br />
+      <b><a href="https://minifier-code.vercel.app/">Minifier-Code</a></b> — Developer tool that minifies CSS/JS in real time and highlights syntax errors. 📈 40% fewer debugging errors, 2–3 hours saved weekly.
+      <br /><a href="https://minifier-code.vercel.app/">Live</a>
+      <br /><sub>React · Next.js · Tailwind CSS · Supabase</sub>
     </td>
   </tr>
 </table>
 
-**More builds:** [Hostellizer](https://github.com/ShanMuhammad23/hostellizer_admin_dashboard) — hostel management SaaS with role-based auth, payments & real-time chat · [Alumni Portal](https://github.com/ShanMuhammad23/alumni-portal) — UOL alumni network · [Dutch Finance App](https://github.com/ShanMuhammad23/dutch-finance-app) — finance management ([live](https://dutch-finance-app.vercel.app)) · [UOL Alert System](https://github.com/ShanMuhammad23/uol-alert-system) — university early-alert system · [FullStack Todo](https://github.com/ShanMuhammad23/fullstacktodo) · [Expense Tracker](https://github.com/ShanMuhammad23/expensetrackerreact) · [TextTools](https://github.com/ShanMuhammad23/TextTools) — text utilities ([live](https://texttools.vercel.app))
+**More builds:** [Zikrova](https://github.com/ShanMuhammad23/zikrova) — bulk price editor for Shopify · [CommentOps](https://github.com/ShanMuhammad23/commentops) — social comment operations dashboard · [ParentFit](https://github.com/ShanMuhammad23/parentfit) — senior fitness & wellness app · [Alumni Portal](https://github.com/ShanMuhammad23/alumni-portal) — UOL alumni network · [UOL Alert System](https://github.com/ShanMuhammad23/uol-alert-system) — university early-alert system · [MoviesSearch](https://github.com/ShanMuhammad23/MoviesSearch) · [TextTools](https://github.com/ShanMuhammad23/TextTools) — text utilities · [Expense Tracker](https://github.com/ShanMuhammad23/expensetrackerreact) · [FullStack Todo](https://github.com/ShanMuhammad23/fullstacktodo) · [Portfolio](https://github.com/ShanMuhammad23/portfolio)
 
 ## Tech I ship with
 
